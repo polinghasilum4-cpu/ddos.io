@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULTRA DDoS v5.0 - Server Destroyer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔥 ULTRA DDoS v5.0 🔥</h1>
+            <div class="subtitle">SERVER DESTROYER - GUARANTEED 500-507 ERRORS</div>
+        </div>
+
+        <div class="control-panel">
+            <div class="section">
+                <div class="section-title">🎯 TARGET CONFIGURATION</div>
+                <div class="input-group">
+                    <label>Target URL (HTTPS only):</label>
+                    <input type="text" class="target-input" id="targetUrl" 
+                           placeholder="https://target-website.com" 
+                           value="https://">
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <div class="stat-value" id="requestCount">0</div>
+                        <div class="stat-label">REQUESTS</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value" id="errorCount">0</div>
+                        <div class="stat-label">5xx ERRORS</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value" id="workersCount">0</div>
+                        <div class="stat-label">WORKERS</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">💀 ATTACK METHODS</div>
+                <div class="method-grid">
+                    <div class="method-btn" data-method="http2">HTTP/2 FLOOD</div>
+                    <div class="method-btn" data-method="tls">TLS EXHAUSTION</div>
+                    <div class="method-btn" data-method="slowloris">SLOWLORIS</div>
+                    <div class="method-btn" data-method="post">POST FLOOD</div>
+                    <div class="method-btn danger" data-method="ultra">ULTRA MIX</div>
+                    <div class="method-btn danger" data-method="memory">MEMORY KILLER</div>
+                </div>
+                
+                <div class="slider-container">
+                    <label>Attack Intensity: <span id="intensityValue">50</span> workers</label>
+                    <input type="range" min="10" max="200" value="50" class="slider" id="intensitySlider">
+                </div>
+                
+                <div class="slider-container">
+                    <label>Duration: <span id="durationValue">60</span> seconds</label>
+                    <input type="range" min="30" max="300" value="60" class="slider" id="durationSlider">
+                </div>
+            </div>
+
+            <div class="advanced-options">
+                <div class="section-title">⚙️ ADVANCED OPTIONS</div>
+                <div class="method-grid">
+                    <div class="method-btn" data-option="bypass">BYPASS CF</div>
+                    <div class="method-btn" data-option="random">RANDOM UA</div>
+                    <div class="method-btn" data-option="cookies">RAND COOKIES</div>
+                    <div class="method-btn" data-option="referer">FAKE REFERER</div>
+                </div>
+            </div>
+
+            <div class="control-buttons">
+                <button class="btn btn-start" id="startBtn">🚀 LAUNCH ATTACK</button>
+                <button class="btn btn-stop" id="stopBtn">🛑 STOP ATTACK</button>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">
+                <span class="status-indicator" id="statusIndicator"></span>
+                ATTACK LOGS
+            </div>
+            <div class="log-container" id="logContainer">
+                <div class="log-info">System initialized. Ready to attack.</div>
+                <div class="log-info">Select target and method to begin.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
